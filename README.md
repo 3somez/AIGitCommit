@@ -58,3 +58,4 @@ This plugin uses AI to automatically generate commit messages based on the chang
 >❌ 禁止闭源使用、二次商业化而不公开代码。
 >
 >详见 LICENSE 文件了解完整条款。
+> Menambahkan nama saya ke daftar kontributor.
